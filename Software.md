@@ -1,5 +1,5 @@
 
-I installed the following versions of software 
+I installed the following versions of software: 
 
 Installer: Anaconda3 4.0.0
 
