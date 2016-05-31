@@ -1,6 +1,6 @@
 I started my search for software and came across a program that seemed to do exactly what I was looking for. The program was written by PopularDemand [1]. I liken this to using a function or features from other programs that may be install in packaged software like RapidMiner.
 
-Upon implementing code into Jupyter Notebook it immediately displayed errors. Upon further investigation the issues was identified as version differences of Python code [2].  The way the Python now read and understood the script had changed. The code was reviewed and adjusted so Python 3.5.1 could execute the program correctly. 
+Upon implementing the code into Jupyter Notebook it immediately displayed errors. Upon further investigation the issues was identified as version differences of Python code [2].  The way the Python now read and understood the script had changed. The code was reviewed and adjusted so Python 3.5.1 could execute the program correctly. 
 
 The program creates "dictionaries" from given inputs provided by the user and performs computations on those dictionaries to arrive at the computed decision matrix result.
 
