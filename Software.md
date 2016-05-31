@@ -1,5 +1,5 @@
 
-I installed the following versions of software: 
+The following versions of software in this effort to develop decision matrix via software : 
 
 Installer: Anaconda3 4.0.0
 
