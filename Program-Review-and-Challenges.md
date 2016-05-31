@@ -4,7 +4,7 @@ Upon implementing code into Jupyter Notebook it immediately displayed errors. Up
 
 The program creates "dictionaries" from given inputs provided by the user and performs computations on those dictionaries to arrive at the computed decision matrix result.
 
-After gettign the decision matrix program to run I attempted to create a static Graphic User Interface (GUI). This step required many attempts to download files that could support the creation of a GUI. I selected QT console to help create the GUI as it had a very simple click-and-drag interface to create a GUI. 
+After getting the decision matrix program to run I attempted to create a static Graphic User Interface (GUI). This step required many attempts to download files that could support the creation of a GUI. I selected QT console to help create the GUI as it had a very simple click-and-drag interface to create a GUI. 
 
 Unfortunate I ran into more coding issues and was unable to finish the implementation of this static GUI
     
