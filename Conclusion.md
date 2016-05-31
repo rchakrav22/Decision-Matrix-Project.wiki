@@ -1,0 +1,4 @@
+With the help of the online community and online resources I was able to modify the decision matrix to work with the upgraded environment and meet the goal of creating a usable decision matrix program.  Furthermore I was able to gain line of sight to implement GUI modifications that would suite my business better.  Id did however take me, a novice Python programmer 10+ hours to progress to this point.
+
+
+If the goal is to perform the BI analysis very quickly and on an inconsistent bases, perhaps using the 3rd party software is acceptable to meet business needs. But, if the BI analysis needs to be in-depth with very business specific inputs and the time and the knowledgeable resources to build and develop business specific BI tools are availalbe, I believe the investment is a feasible approach.  
