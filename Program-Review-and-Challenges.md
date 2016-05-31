@@ -3,4 +3,8 @@ I started my search for software and came across a program that seemed to do exa
 Upon implementing code into Jupyter Notebook it immediately displayed errors. Upon further investigation the issues was identified as version differences of Python code [2].  The way the Python now read and understood the script had changed. The code was reviewed and adjusted so Python 3.5.1 could execute the program correctly. 
 
 The program creates "dictionaries" from given inputs provided by the user and performs computations on those dictionaries to arrive at the computed decision matrix result.
+
+After gettign the decision matrix program to run I attempted to create a static Graphic User Interface (GUI). This step required many attempts to download files that could support the creation of a GUI. I selected QT console to help create the GUI as it had a very simple click-and-drag interface to create a GUI. 
+
+Unfortunate I ran into more coding issues and was unable to finish the implementation of this static GUI
     
