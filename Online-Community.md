@@ -1,3 +1,3 @@
-The online community for Python plays a very large role in progress the language further and getting more users. For this project I treated the community as the source for functions for Business Intelligence analysis.  
+The online community for Python plays a very large role in progressing the language further and getting more users. For this project I use the community as the source for functions for Business Intelligence analysis.  
 
-the online community is the best resource for correcting code that may have issues or is no longer compatible with certain versions of code.  Additionally, it is a phenomenal resource to learn about the programs and, because it's and open source program, many individuals works to create very helpful features for use by the community.
+The online community is the best resource for correcting code that may have issues or is no longer compatible with certain versions of code.  Additionally, it is a phenomenal resource to learn about the programs and, because it is open to the public, many individuals works to create very helpful features for use by the community.
