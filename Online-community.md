@@ -1,1 +1,1 @@
-the online community for Python plays a very large role in progress the language further and getting more users. For this project I treated the community as the source for functions for Business Intelligence analysis.  
+The online community for Python plays a very large role in progress the language further and getting more users. For this project I treated the community as the source for functions for Business Intelligence analysis.  
