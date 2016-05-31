@@ -4,7 +4,7 @@
 
 [[Software]]
 
-[[Online community]]
+[[Online Community]]
 
 [[Program Review and Challenges]]
 
