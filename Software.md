@@ -1,7 +1,12 @@
+
+I installed the following versions of software 
+
 Installer: Anaconda3 4.0.0
 
-Platform: Jupyter Notebook
+Platform: Jupyter Notebook 3.5.1
 
-Language: Python3
+Language: Python 3
 
-Graphical User Interface Software: OT Creator
+Graphical User Interface Software: OT Creator 4.0.0
+
+These where the version available at the time of this project.  The software listed above was recommended during my research on the online communities 
