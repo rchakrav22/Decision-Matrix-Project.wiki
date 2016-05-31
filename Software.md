@@ -1,5 +1,5 @@
 
-The following versions of software in this effort to develop decision matrix via software : 
+The following versions of software in this effort to develop decision matrix via software [3] : 
 
 Installer: Anaconda3 4.0.0
 
