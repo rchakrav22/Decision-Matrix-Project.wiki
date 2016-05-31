@@ -1,1 +1,5 @@
 The Decision Matrix Project is an attempt to explore the creation and use of Business Intelligence (BI) tools in programming languages.  In addition to the complexities and challenges associated with creating a BI tool the project aims to highlight benefits and drawbacks of utilizing open source programming as opposed to packaged software such as RapidMiner.
+
+The use of open source resources allows for development and learning and flexibility.  Programs can be designed specifically for the BI effort that is of interest.
+
+However, there is a drawback. When searching for BI tool in the community it may be difficult to find the code that really matches the BI analysis requested and it could mean that the the code you do find is out of date and doesn't work with new programming environments.   
