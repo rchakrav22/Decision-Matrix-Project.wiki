@@ -15,3 +15,6 @@ http://jupyter.readthedocs.io/en/latest/install.html
 http://stackoverflow.com/questions/15785719/how-to-print-a-dictionary-line-by-line-in-python
 
 [6] onestopprogramming. "Python Beginner Tutorial 2 (For Absolute Beginners)" online video clip, YouTube. YouTube, Jan 16 2014 
+
+[7] Shantnu. "Your first GUI app with Python and PyQt" March 20th 2015 
+http://pythonforengineers.com/your-first-gui-app-with-python-and-pyqt/
