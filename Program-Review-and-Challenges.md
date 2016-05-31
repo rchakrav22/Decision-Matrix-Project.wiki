@@ -6,7 +6,7 @@ The program creates "dictionaries" [5] from given inputs provided by the user an
 
 https://cloud.githubusercontent.com/assets/19666710/15681722/620bd530-2728-11e6-836e-7a7c3d95ec07.png
 
-After getting the decision matrix program to run I attempted to create a static Graphic User Interface (GUI). This step required many attempts to download files that could support the creation of a GUI. I selected QT console to help create the GUI as it had a very simple click-and-drag interface to create a GUI. 
+After getting the decision matrix program to run I attempted to create a static Graphic User Interface (GUI)[7]. This step required many attempts to download files that could support the creation of a GUI. I selected QT console to help create the GUI as it had a very simple click-and-drag interface to create a GUI. 
 
 https://github.com/rchakrav22/Decision-Matrix-Project/issues/1
 
