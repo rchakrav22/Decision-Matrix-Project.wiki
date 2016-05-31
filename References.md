@@ -8,7 +8,7 @@
 [3] Jupyter Team. "Jupyter Documentation 4.1" May 30th 2016.
 http://jupyter.readthedocs.io/en/latest/install.html
 
-[4] Python."Python 3.5.1 documentation" May 28 2016
+[4] Python."Python 3.5.1 documentation" May 28 2016  
  https://docs.python.org/3.5/
 
 [5] Jett "How to print a dictionary line by line in Python?"April 3rd 2013
