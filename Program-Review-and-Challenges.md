@@ -8,5 +8,5 @@ After getting the decision matrix program to run I attempted to create a static 
 
 https://github.com/rchakrav22/Decision-Matrix-Project/issues/1
 
-Unfortunate I ran into more coding issues and was unable to finish the implementation of this static GUI
+Unfortunatly I ran into more coding issues and was unable to finish the implementation of this static GUI
     
