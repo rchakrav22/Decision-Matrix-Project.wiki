@@ -2,4 +2,4 @@ The Decision Matrix Project is an attempt to explore the creation and use of Bus
 
 The use of open source resources allows for development and learning and flexibility.  Programs can be designed specifically for the BI effort that is of interest.
 
-However, there is a drawback. When searching for BI tool in the community it may be difficult to find the code that really matches the BI analysis requested and it could mean that the the code you do find is out of date and doesn't work with new programming environments.   
+However, there is a drawback. When searching for BI tool in the community it may be difficult to find the code that really matches the BI analysis requested and it could mean that the the code you do find is out of date and doesn't work with new programming environments.  Additionally with these issues comes delays in getting the analysis completed as the corrections/ upgrades are dependent on the skill sets of the programmers supporting the BI effort.
