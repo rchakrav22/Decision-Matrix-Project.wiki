@@ -1,6 +1,9 @@
 def _line_break():
+
     print('*') 
+
 def get_choices():
+
     """Gets decision choices from user"""
     choices = []
     more_choices = True
